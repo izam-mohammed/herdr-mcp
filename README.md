@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **this repo is archived ~ i found a better solution, and it's herdr's own cli.**
+>
+> `herdr agent`, `herdr pane`, `herdr tab` and `herdr workspace` already do this job, and your
+> agent already knows how to run a command. so the logical thing is to use that. middle
+> management has been made redundant.
+>
+> start with `herdr --help`, or hand your agent the output of `herdr --skill`. everything below
+> is kept for reference: no more updates, no more security fixes.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
@@ -7,8 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://izam-mohammed.github.io/herdr-mcp/">site</a> ·
-  <a href="https://izam-mohammed.github.io/herdr-mcp/docs/">docs</a> ·
+  <a href="docs/book/src/SUMMARY.md">docs</a> ·
   <a href="https://github.com/izam-mohammed/herdr-mcp/releases">releases</a>
 </p>
 
@@ -87,7 +96,7 @@ line per check, and it prints no secrets.
 
 ## What it can do
 
-63 tools by default, grouped, and 26 more in an `admin` group that is off. The full list, with arguments, is in the [docs](https://izam-mohammed.github.io/herdr-mcp/docs/).
+63 tools by default, grouped, and 26 more in an `admin` group that is off. The full list, with arguments, is in the [docs](docs/book/src/SUMMARY.md).
 
 | Area | Tools | What for |
 | --- | --- | --- |

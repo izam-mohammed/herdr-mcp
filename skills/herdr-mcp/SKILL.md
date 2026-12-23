@@ -53,8 +53,8 @@ again; remove with `claude mcp remove herdr` and deleting the binary.
 | a tool or family is missing | its group is off (`--tools`, `HERDR_MCP_TOOLS`), or the version is older | run the doctor, then compare the version with the latest release |
 | `workspace_group_close_required` | the workspace is part of a worktree group | ask the user; never add `close_group` to get past it |
 
-All codes: [errors](https://izam-mohammed.github.io/herdr-mcp/docs/errors.html),
-and [safety](https://izam-mohammed.github.io/herdr-mcp/docs/safety.html).
+All codes: [errors](https://github.com/izam-mohammed/herdr-mcp/blob/main/docs/book/src/errors.md),
+and [safety](https://github.com/izam-mohammed/herdr-mcp/blob/main/docs/book/src/safety.md).
 
 ## The doctor
 
